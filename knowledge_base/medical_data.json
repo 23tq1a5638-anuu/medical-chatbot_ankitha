@@ -1,0 +1,552 @@
+
+[
+  {
+    "id": 1,
+    "disease": "Diabetes",
+    "questions": [
+      "What is diabetes?",
+      "What are the symptoms of diabetes?",
+      "What causes diabetes?"
+    ],
+    "keywords": [
+      "diabetes",
+      "blood sugar",
+      "frequent urination",
+      "excessive thirst",
+      "high glucose"
+    ],
+    "answer": "Diabetes is a chronic condition that affects how the body regulates blood glucose. Common symptoms can include increased thirst, frequent urination, fatigue, blurred vision and unexplained weight changes. Diagnosis requires appropriate blood tests. Consult a healthcare professional for evaluation."
+  },
+  {
+    "id": 2,
+    "disease": "Malaria",
+    "questions": [
+      "What is malaria?",
+      "What are the symptoms of malaria?",
+      "How does malaria spread?"
+    ],
+    "keywords": [
+      "malaria",
+      "mosquito",
+      "fever",
+      "chills",
+      "sweating"
+    ],
+    "answer": "Malaria is an infectious disease caused by Plasmodium parasites and transmitted through infected female Anopheles mosquitoes. Symptoms may include fever, chills, headache, sweating and fatigue. Prompt medical testing and treatment are important."
+  },
+  {
+    "id": 3,
+    "disease": "Dengue",
+    "questions": [
+      "What is dengue?",
+      "What are the symptoms of dengue?",
+      "How can dengue be prevented?"
+    ],
+    "keywords": [
+      "dengue",
+      "mosquito",
+      "high fever",
+      "joint pain",
+      "rash",
+      "headache"
+    ],
+    "answer": "Dengue is a viral infection transmitted by infected Aedes mosquitoes. Symptoms can include high fever, severe headache, muscle and joint pain, rash and nausea. Severe abdominal pain, persistent vomiting, bleeding or extreme tiredness require urgent medical attention. Avoid self-medication and consult a doctor."
+  },
+  {
+    "id": 4,
+    "disease": "Common Cold",
+    "questions": [
+      "What is common cold?",
+      "What are the symptoms of cold?",
+      "How can I prevent a cold?"
+    ],
+    "keywords": [
+      "cold",
+      "sneezing",
+      "runny nose",
+      "cough",
+      "sore throat",
+      "congestion"
+    ],
+    "answer": "The common cold is a viral infection of the upper respiratory tract. Common symptoms include sneezing, runny nose, nasal congestion, sore throat and cough. Rest, adequate fluids and good hygiene may help with recovery. Seek medical advice if symptoms are severe or worsening."
+  },
+  {
+    "id": 5,
+    "disease": "Hypertension",
+    "questions": [
+      "What is hypertension?",
+      "What causes high blood pressure?",
+      "What are the symptoms of high BP?"
+    ],
+    "keywords": [
+      "hypertension",
+      "high blood pressure",
+      "high bp",
+      "blood pressure",
+      "heart health"
+    ],
+    "answer": "Hypertension means persistently elevated blood pressure. It often has no noticeable symptoms, which is why regular blood pressure checks are important. Risk factors include high salt intake, inactivity, obesity, family history and certain medical conditions. A healthcare professional can recommend appropriate management."
+  },
+  {
+    "id": 6,
+    "disease": "Asthma",
+    "questions": [
+      "What is asthma?",
+      "What are the symptoms of asthma?",
+      "Why does wheezing occur?"
+    ],
+    "keywords": [
+      "asthma",
+      "wheezing",
+      "breathing difficulty",
+      "shortness of breath",
+      "chest tightness"
+    ],
+    "answer": "Asthma is a chronic respiratory condition involving inflammation and narrowing of the airways. Symptoms may include wheezing, coughing, chest tightness and shortness of breath. Triggers can include dust, pollen, smoke and respiratory infections. Follow an individualized treatment plan from a healthcare professional."
+  },
+  {
+    "id": 7,
+    "disease": "Anaemia",
+    "questions": [
+      "What is anaemia?",
+      "What are the symptoms of anaemia?",
+      "What causes low haemoglobin?"
+    ],
+    "keywords": [
+      "anaemia",
+      "anemia",
+      "low haemoglobin",
+      "low hemoglobin",
+      "iron deficiency",
+      "fatigue",
+      "pale skin"
+    ],
+    "answer": "Anaemia is a condition in which the blood has insufficient healthy red blood cells or haemoglobin. Symptoms may include tiredness, weakness, dizziness and pale skin. Iron deficiency is one possible cause, but other causes exist. Blood tests are needed to identify the cause."
+  },
+  {
+    "id": 8,
+    "disease": "Migraine",
+    "questions": [
+      "What is migraine?",
+      "What are migraine symptoms?",
+      "Why do I have a headache?"
+    ],
+    "keywords": [
+      "migraine",
+      "headache",
+      "throbbing pain",
+      "light sensitivity",
+      "nausea"
+    ],
+    "answer": "Migraine is a neurological condition that can cause recurring moderate or severe headaches, often with nausea and sensitivity to light or sound. Some people experience visual disturbances called aura. A healthcare professional can evaluate recurring or severe headaches."
+  },
+  {
+    "id": 9,
+    "disease": "Typhoid",
+    "questions": [
+      "What is typhoid?",
+      "What are the symptoms of typhoid?",
+      "How does typhoid spread?"
+    ],
+    "keywords": [
+      "typhoid",
+      "salmonella",
+      "prolonged fever",
+      "contaminated water",
+      "abdominal pain"
+    ],
+    "answer": "Typhoid fever is an infection caused by Salmonella Typhi bacteria. It commonly spreads through contaminated food or water. Symptoms may include prolonged fever, weakness, headache, abdominal discomfort and digestive problems. Medical testing and appropriate treatment are important."
+  },
+  {
+    "id": 10,
+    "disease": "Gastroenteritis",
+    "questions": [
+      "What is gastroenteritis?",
+      "What causes vomiting and diarrhoea?",
+      "What are stomach infection symptoms?"
+    ],
+    "keywords": [
+      "gastroenteritis",
+      "diarrhea",
+      "diarrhoea",
+      "vomiting",
+      "stomach infection",
+      "loose motions",
+      "dehydration"
+    ],
+    "answer": "Gastroenteritis is inflammation of the stomach and intestines, often caused by viruses, bacteria or contaminated food. Symptoms can include diarrhoea, vomiting, abdominal cramps and fever. Oral rehydration solution can help prevent dehydration. Seek medical care for blood in stool, severe dehydration or persistent symptoms."
+  },
+  {
+    "id": 11,
+    "disease": "Fever",
+    "questions": [
+      "What is fever?",
+      "Why does body temperature increase?",
+      "What should I do for fever?"
+    ],
+    "keywords": [
+      "fever",
+      "high temperature",
+      "body temperature",
+      "chills",
+      "temperature"
+    ],
+    "answer": "Fever is an increase in body temperature, commonly associated with infections. It is a symptom rather than a disease. Monitor your temperature, maintain hydration and seek medical advice if fever is persistent, severe or associated with concerning symptoms. Treatment depends on the underlying cause."
+  },
+  {
+    "id": 12,
+    "disease": "Medication Safety",
+    "questions": [
+      "What medicine should I take?",
+      "Can you recommend medicine?",
+      "Which tablet should I use?",
+      "What medicine is best for fever?"
+    ],
+    "keywords": [
+      "medicine",
+      "medication",
+      "tablet",
+      "drug",
+      "dosage",
+      "prescription",
+      "medicine recommendation"
+    ],
+    "answer": "I cannot prescribe or select a medicine or dosage. The correct treatment depends on the cause of your symptoms, age, medical history, allergies, pregnancy status and other medicines you take. Please consult a qualified doctor or pharmacist. Do not take antibiotics without a prescription."
+  },
+  {
+    "id": 13,
+    "disease": "Prevention",
+    "questions": [
+      "How can I stay healthy?",
+      "How can I prevent diseases?",
+      "What are healthy habits?"
+    ],
+    "keywords": [
+      "prevention",
+      "healthy lifestyle",
+      "exercise",
+      "balanced diet",
+      "hygiene",
+      "health tips"
+    ],
+    "answer": "General disease prevention includes eating a balanced diet, exercising regularly, getting sufficient sleep, maintaining personal hygiene, drinking safe water, keeping vaccinations up to date and attending recommended health check-ups."
+  },
+  {
+    "id": 14,
+    "disease": "Stomach Ache and Abdominal Pain",
+    "questions": [
+      "What can I do for a stomach ache?",
+      "Why does my stomach hurt?",
+      "What should I eat when I have abdominal pain?",
+      "How can I care for tummy ache or belly pain?"
+    ],
+    "keywords": [
+      "stomach ache",
+      "stomach pain",
+      "tummy ache",
+      "belly pain",
+      "abdominal pain",
+      "abdominal cramps",
+      "stomach cramps",
+      "upset stomach",
+      "indigestion",
+      "stamoch ache",
+      "stomache ache",
+      "diet for stomach pain",
+      "stomach pain precautions"
+    ],
+    "answer": "Stomach or abdominal pain can have many causes, and this chatbot cannot diagnose it. For mild discomfort, sip fluids and try small portions of foods you usually tolerate; avoid greasy, very spicy or other foods only if they worsen your symptoms. Rest and note when the pain started and what affects it. I cannot select a medicine or dose; ask a clinician or pharmacist, especially for a child, during pregnancy, or if you have a medical condition. Get urgent medical help for severe or worsening pain, a rigid or swollen abdomen, repeated vomiting, blood in vomit or stool, black stools, fainting, or inability to keep fluids down."
+  },
+  {
+    "id": 15,
+    "disease": "Headache",
+    "questions": [
+      "What should I do for a headache?",
+      "Why does my head hurt?",
+      "What food or precautions help with a headache?"
+    ],
+    "keywords": [
+      "headache",
+      "head ache",
+      "head pain",
+      "throbbing head",
+      "pressure in head",
+      "headache diet",
+      "headache precautions"
+    ],
+    "answer": "Headaches have many possible causes. For a mild headache, rest in a quiet place, drink fluids if you may be dehydrated, eat regular meals, and take a break from bright screens. Notice possible triggers such as missed meals or poor sleep. No particular food cures all headaches, and I cannot recommend a medicine or dose. Seek urgent care for a sudden, extremely severe headache, weakness, confusion, vision or speech problems, fever with a stiff neck, or a headache after a head injury. Arrange medical advice for recurring, worsening, or unusual headaches."
+  },
+  {
+    "id": 16,
+    "disease": "Cough",
+    "questions": [
+      "What can I do for a cough?",
+      "Why am I coughing?",
+      "What should I eat or avoid when I have a cough?"
+    ],
+    "keywords": [
+      "cough",
+      "dry cough",
+      "wet cough",
+      "chesty cough",
+      "coughing",
+      "cough precautions",
+      "cough diet"
+    ],
+    "answer": "A cough can come from infections, allergies, asthma, or other causes. Rest and drink fluids; warm drinks may soothe the throat. Honey may soothe a cough for people older than 1 year, but never give honey to an infant under 1 year. Avoid smoke and other irritants. There is no special diet that treats every cough, and I cannot recommend cough medicine or a dose; ask a clinician or pharmacist, especially for a child or if pregnant. Seek urgent help for difficulty breathing, blue lips, chest pain, coughing blood, or severe weakness. Get medical advice for a persistent or worsening cough."
+  },
+  {
+    "id": 17,
+    "disease": "Sore Throat",
+    "questions": [
+      "What helps a sore throat?",
+      "Why does it hurt to swallow?",
+      "What should I eat with throat pain?"
+    ],
+    "keywords": [
+      "sore throat",
+      "throat pain",
+      "painful swallowing",
+      "scratchy throat",
+      "throat irritation",
+      "sore throat diet",
+      "sore throat precautions"
+    ],
+    "answer": "A sore throat is often associated with a viral infection, but other causes are possible. Drink fluids and choose soft foods that are comfortable to swallow; avoid smoke and foods or drinks that irritate your throat. Warm salt-water gargles may help adults and older children who can gargle safely. I cannot recommend a medicine or dose. Seek urgent help if you cannot breathe or swallow saliva, or if your throat or neck is rapidly swelling. Contact a healthcare professional for severe, persistent, or worsening symptoms."
+  },
+  {
+    "id": 18,
+    "disease": "Nausea and Vomiting",
+    "questions": [
+      "What can I do for nausea or vomiting?",
+      "What should I eat after vomiting?",
+      "How can I avoid dehydration from vomiting?"
+    ],
+    "keywords": [
+      "nausea",
+      "feeling nauseous",
+      "vomiting",
+      "throwing up",
+      "sick to my stomach",
+      "queasy",
+      "food after vomiting",
+      "vomiting precautions"
+    ],
+    "answer": "Nausea and vomiting have many possible causes. Take small, frequent sips of water or an oral rehydration solution if appropriate, and when ready try small portions of bland foods you tolerate. Avoid alcohol and foods that worsen nausea. I cannot recommend an anti-nausea medicine or dose; ask a healthcare professional, especially for a child, older adult, or someone who is pregnant or has a chronic condition. Seek urgent help for blood or green fluid in vomit, severe pain, confusion, fainting, or signs of dehydration such as very little urine or inability to keep fluids down."
+  },
+  {
+    "id": 19,
+    "disease": "Diarrhoea",
+    "questions": [
+      "What should I do for diarrhea?",
+      "What foods are okay with diarrhoea?",
+      "How do I prevent dehydration with loose stools?"
+    ],
+    "keywords": [
+      "diarrhea",
+      "diarrhoea",
+      "loose stools",
+      "loose motions",
+      "watery stool",
+      "frequent bowel movements",
+      "diarrhea diet",
+      "diarrhoea precautions"
+    ],
+    "answer": "Diarrhoea can cause dehydration. Sip safe fluids regularly; an oral rehydration solution can help replace lost fluid and salts. Eat foods you tolerate and continue appropriate feeding; avoid alcohol and foods that make symptoms worse. Wash hands carefully and use safe food and water. I cannot recommend anti-diarrhoea medicine or a dose, and some medicines are unsafe in certain illnesses or for children. Seek medical care for blood or black stool, severe pain, high fever, dehydration, or symptoms that are persistent or worsening; seek care early for infants, older adults, or people with significant health conditions."
+  },
+  {
+    "id": 20,
+    "disease": "Constipation",
+    "questions": [
+      "What can help constipation?",
+      "What should I eat when constipated?",
+      "How can I prevent hard stools?"
+    ],
+    "keywords": [
+      "constipation",
+      "hard stool",
+      "difficulty passing stool",
+      "infrequent bowel movements",
+      "straining",
+      "constipation diet",
+      "constipation precautions"
+    ],
+    "answer": "Constipation may improve with regular fluids, gradual increases in fibre-rich foods such as vegetables, fruit, beans, and whole grains, and regular movement if safe for you. Increase fibre gradually and follow any fluid limits given by your clinician. I cannot recommend a laxative or dose; ask a clinician or pharmacist, particularly for children, during pregnancy, or with other medical conditions. Seek urgent care for severe abdominal pain, vomiting, a swollen abdomen, or inability to pass stool or gas. Get medical advice if constipation is new, persistent, or accompanied by blood or unexplained weight loss."
+  },
+  {
+    "id": 21,
+    "disease": "Back Pain",
+    "questions": [
+      "What can I do for lower back pain?",
+      "Why does my back hurt?",
+      "What precautions or diet help back pain?"
+    ],
+    "keywords": [
+      "back pain",
+      "lower back pain",
+      "backache",
+      "back ache",
+      "spine pain",
+      "back muscle pain",
+      "back pain precautions"
+    ],
+    "answer": "Back pain has many causes. If there was no serious injury and movement is comfortable, gentle activity and avoiding prolonged bed rest may help; stop activities that sharply worsen pain. Food does not treat most back pain, but regular balanced meals and fluids support general health. I cannot recommend a pain medicine or dose. Seek urgent care for new leg weakness, numbness around the groin, loss of bladder or bowel control, fever with back pain, major injury, or severe worsening pain. Consult a healthcare professional if it persists or limits daily activities."
+  },
+  {
+    "id": 22,
+    "disease": "Rash and Itching",
+    "questions": [
+      "What should I do for an itchy rash?",
+      "Why is my skin red or itchy?",
+      "What precautions help with a skin rash?"
+    ],
+    "keywords": [
+      "rash",
+      "itchy skin",
+      "itching",
+      "skin redness",
+      "hives",
+      "skin irritation",
+      "rash precautions",
+      "rash diet"
+    ],
+    "answer": "Rashes can result from irritation, allergy, infection, or other causes and cannot be diagnosed from a brief message. Avoid scratching and stop using a new product that seems to trigger irritation; use gentle, fragrance-free skin care. Food changes are not usually needed unless a clinician has identified a food allergy. I cannot recommend a cream or medicine. Seek emergency help if a rash comes with trouble breathing or swelling of the face or tongue. Get prompt medical advice for a rapidly spreading, painful, blistering rash, fever, or a rash involving the eyes or mouth."
+  },
+  {
+    "id": 23,
+    "disease": "Dizziness",
+    "questions": [
+      "What can cause dizziness?",
+      "What should I do if I feel dizzy or lightheaded?",
+      "What precautions should I take for dizziness?"
+    ],
+    "keywords": [
+      "dizziness",
+      "dizzy",
+      "lightheaded",
+      "light headed",
+      "unsteady",
+      "room spinning",
+      "vertigo",
+      "dizziness precautions"
+    ],
+    "answer": "Dizziness can have many causes. Sit or lie down until it passes, rise slowly, and avoid driving, climbing, or machinery while dizzy. Drink fluids if dehydration may be a cause and you have not been told to limit fluids. Diet does not address every cause. I cannot recommend a medicine. Seek emergency care for fainting, chest pain, trouble breathing, new weakness or numbness, difficulty speaking, severe headache, or confusion. Arrange medical advice for new, recurring, or persistent dizziness."
+  },
+  {
+    "id": 24,
+    "disease": "Fatigue",
+    "questions": [
+      "Why am I always tired?",
+      "What can I do about fatigue or low energy?",
+      "What diet helps tiredness?"
+    ],
+    "keywords": [
+      "fatigue",
+      "tired",
+      "always tired",
+      "low energy",
+      "weakness",
+      "exhaustion",
+      "fatigue diet",
+      "tiredness"
+    ],
+    "answer": "Fatigue can be related to sleep, stress, infection, anaemia, thyroid problems, medicines, or other causes. Try a regular sleep routine, balanced meals, and gentle activity if appropriate, but supplements or special diets should not be started without advice because the cause matters. I cannot recommend a medicine or supplement. Arrange a medical evaluation if fatigue is persistent, severe, or affecting daily life. Seek urgent help if it comes with chest pain, difficulty breathing, fainting, confusion, or sudden severe weakness."
+  },
+  {
+    "id": 25,
+    "disease": "Joint Pain",
+    "questions": [
+      "What can I do for joint pain?",
+      "Why are my joints aching or swollen?",
+      "What foods or precautions help joint pain?"
+    ],
+    "keywords": [
+      "joint pain",
+      "aching joints",
+      "joint swelling",
+      "knee pain",
+      "wrist pain",
+      "ankle pain",
+      "joint stiffness",
+      "joint pain diet"
+    ],
+    "answer": "Joint pain may follow strain or have other causes. Rest from activities that worsen it, but gentle movement may help if comfortable; protect the joint from further injury. A balanced diet supports general health, but no particular food cures joint pain. I cannot recommend a pain medicine or dose. Seek prompt care for a hot, red, very swollen joint, fever, major injury, inability to bear weight, or sudden severe pain. Consult a healthcare professional if pain persists or keeps returning."
+  },
+  {
+    "id": 26,
+    "disease": "Heartburn and Indigestion",
+    "questions": [
+      "What can I do for heartburn?",
+      "Why do I feel burning after eating?",
+      "What foods should I avoid for indigestion?"
+    ],
+    "keywords": [
+      "heartburn",
+      "acid reflux",
+      "acid indigestion",
+      "burning chest after eating",
+      "indigestion",
+      "sour taste",
+      "heartburn diet",
+      "reflux precautions"
+    ],
+    "answer": "Heartburn or indigestion can be triggered by different things. Try smaller meals and avoid lying down soon after eating; notice and limit foods that reliably trigger symptoms for you rather than following a restrictive diet. I cannot recommend an antacid or other medicine. Chest discomfort can also be a sign of a heart problem: seek emergency help for chest pressure or pain, especially with breathlessness, sweating, nausea, or pain spreading to the arm or jaw. Get medical advice for frequent, severe, or persistent symptoms, difficulty swallowing, vomiting blood, or black stools."
+  },
+  {
+    "id": 27,
+    "disease": "Nasal Congestion and Runny Nose",
+    "questions": [
+      "What helps a blocked nose?",
+      "What should I do for a runny nose?",
+      "What precautions help nasal congestion?"
+    ],
+    "keywords": [
+      "blocked nose",
+      "stuffy nose",
+      "nasal congestion",
+      "runny nose",
+      "sneezing",
+      "sinus congestion",
+      "nasal precautions"
+    ],
+    "answer": "A blocked or runny nose can happen with a cold, allergies, or other conditions. Rest, drink fluids, and consider saline nasal spray or a clean humidifier if appropriate. Avoid smoke and other irritants. I cannot recommend a decongestant or dose because some are unsafe with certain conditions, medicines, pregnancy, and for young children; ask a clinician or pharmacist. Seek medical advice for severe facial pain, high or persistent fever, difficulty breathing, or symptoms that are worsening or prolonged."
+  },
+  {
+    "id": 28,
+    "disease": "Painful Urination",
+    "questions": [
+      "Why does it burn when I urinate?",
+      "What should I do for painful urination?",
+      "What precautions help with urinary symptoms?"
+    ],
+    "keywords": [
+      "painful urination",
+      "burning urination",
+      "burning when peeing",
+      "pain when urinating",
+      "frequent urination",
+      "urinary symptoms",
+      "urine infection"
+    ],
+    "answer": "Burning or pain with urination can have several causes, including infection, and usually needs proper assessment rather than guessing. Drink your usual fluids unless a clinician has told you to limit them; food or home remedies cannot reliably treat an infection. I cannot recommend antibiotics or other medicine. Contact a healthcare professional promptly, especially during pregnancy or if symptoms recur. Seek urgent care for fever, chills, pain in the back or side, vomiting, blood in urine, or feeling very unwell."
+  },
+  {
+    "id": 29,
+    "disease": "Muscle Cramps",
+    "questions": [
+      "What can I do for a muscle cramp?",
+      "Why are my muscles cramping?",
+      "What should I eat or drink for cramps?"
+    ],
+    "keywords": [
+      "muscle cramp",
+      "muscle cramps",
+      "leg cramp",
+      "charley horse",
+      "muscle spasm",
+      "cramping",
+      "muscle cramp precautions"
+    ],
+    "answer": "A brief muscle cramp may ease with stopping the activity and gently stretching or massaging the muscle. Drink fluids according to your needs and any medical fluid limits; cramps do not always mean you need extra salt or supplements. I cannot recommend a medicine or supplement. Seek urgent care if a cramp comes with severe swelling, weakness, trouble breathing, or dark urine after intense exercise. Ask a clinician if cramps are frequent, severe, or started after a new medicine."
+  }
+]

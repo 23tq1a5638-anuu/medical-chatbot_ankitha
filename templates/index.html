@@ -1,0 +1,100 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Medical Chatbot</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="main-container">
+
+    <div class="chat-header">
+        <div class="logo">✚</div>
+        <div>
+            <h2>Medical Chatbot</h2>
+            <p>Your Healthcare Information Assistant</p>
+        </div>
+        <span class="status">Online</span>
+        <form method="post" action="{{ url_for('logout') }}">
+            <button class="logout-button" type="submit">Log out</button>
+        </form>
+    </div>
+
+    <div class="chat-container" id="chatContainer">
+
+        <div class="message bot-message">
+            <div class="avatar">✚</div>
+            <div class="message-content">
+                Hello! Welcome to Medical Chatbot.
+
+                <br><br>
+
+                I can help you understand:
+                <ul>
+                    <li>Basic disease information</li>
+                    <li>Common symptoms</li>
+                    <li>Causes of diseases</li>
+                    <li>Prevention methods</li>
+                    <li>General diet and self-care information</li>
+                    <li>Precautions and when to seek medical care</li>
+                </ul>
+
+                I cannot diagnose conditions or recommend medicines. Please
+                enter your symptom or question below.
+            </div>
+        </div>
+
+    </div>
+
+    <div class="suggestions">
+        <button onclick="sendSuggestion('What is diabetes?')">
+            Diabetes
+        </button>
+
+        <button onclick="sendSuggestion('What is malaria?')">
+            Malaria
+        </button>
+
+        <button onclick="sendSuggestion('What is dengue?')">
+            Dengue
+        </button>
+
+        <button onclick="sendSuggestion('What is hypertension?')">
+            Blood Pressure
+        </button>
+    </div>
+
+    <div class="input-container">
+
+        <input
+            type="text"
+            id="userInput"
+            placeholder="Ask your medical question..."
+            maxlength="500"
+            autocomplete="off"
+        >
+
+        <button id="sendButton" onclick="sendMessage()">
+            Send ➤
+        </button>
+
+    </div>
+
+    <div class="disclaimer">
+        General health information only; this chatbot does not diagnose or
+        recommend medicines. Consult a qualified healthcare professional.
+    </div>
+
+</div>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>
